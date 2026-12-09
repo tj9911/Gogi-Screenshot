@@ -1,10 +1,14 @@
-<p align="center"><img src="Editor/icons/bacon-128.png" width="88" height="88" alt="Gogi Screenshot"></p>
+<p align="center"><img src="Editor/icons/bacon-128.png" width="88" height="88" alt="Gogi Screenshot bacon logo on a yellow background"></p>
 <h1 align="center">Gogi Screenshot</h1>
 <p align="center"><a href="README.md">ไทย</a> · <a href="README.en.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
 <p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.9.0/Gogi-Screenshot-v1.9.0-win-x64.zip">⬇ Download the Windows ZIP · v1.9.0</a></strong></p>
 
 Capture one monitor, all monitors, or a specific window on Windows. Crop the image, add text or highlights, and save as PNG or PDF. The app is available in English, Thai, and Korean.
+
+## Editor preview
+
+![Gogi Screenshot v1.9.0 editor with English menus, a text annotation, and a yellow highlight](docs/images/editor-v1.9.0-en.png)
 
 ## Get started
 

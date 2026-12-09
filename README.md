@@ -1,10 +1,14 @@
-<p align="center"><img src="Editor/icons/bacon-128.png" width="88" height="88" alt="Gogi Screenshot"></p>
+<p align="center"><img src="Editor/icons/bacon-128.png" width="88" height="88" alt="โลโก้เบคอนพื้นเหลืองของ Gogi Screenshot"></p>
 <h1 align="center">Gogi Screenshot</h1>
 <p align="center"><a href="README.md">ไทย</a> · <a href="README.en.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
 <p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.9.0/Gogi-Screenshot-v1.9.0-win-x64.zip">⬇ ดาวน์โหลด ZIP สำหรับ Windows · v1.9.0</a></strong></p>
 
 แคปมอนิเตอร์เดียว ทุกมอนิเตอร์ หรือหน้าต่างที่เลือกบน Windows แล้วครอป ใส่ข้อความ หรือไฮไลต์ก่อนบันทึกเป็น PNG หรือ PDF แอปมีเมนูภาษาไทย อังกฤษ และเกาหลี
+
+## ตัวอย่างหน้าแก้ไข
+
+![หน้าแก้ไข Gogi Screenshot v1.9.0 เมนูภาษาไทย พร้อมข้อความและไฮไลต์สีเหลือง](docs/images/editor-v1.9.0-th.png)
 
 ## เริ่มใช้งาน
 

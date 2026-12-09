@@ -1,10 +1,14 @@
-<p align="center"><img src="Editor/icons/bacon-128.png" width="88" height="88" alt="Gogi Screenshot"></p>
+<p align="center"><img src="Editor/icons/bacon-128.png" width="88" height="88" alt="노란색 배경의 Gogi Screenshot 베이컨 로고"></p>
 <h1 align="center">Gogi Screenshot</h1>
 <p align="center"><a href="README.md">ไทย</a> · <a href="README.en.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
 <p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.9.0/Gogi-Screenshot-v1.9.0-win-x64.zip">⬇ Windows용 ZIP 다운로드 · v1.9.0</a></strong></p>
 
 Windows에서 모니터 하나, 모든 모니터 또는 특정 창을 캡처할 수 있습니다. 이미지를 자르고 텍스트나 강조 표시를 추가한 뒤 PNG 또는 PDF로 저장하세요. 앱은 한국어, 영어, 태국어를 지원합니다.
+
+## 편집 화면 미리 보기
+
+![한국어 메뉴와 텍스트 주석, 노란색 강조 표시가 있는 Gogi Screenshot v1.9.0 편집 화면](docs/images/editor-v1.9.0-ko.png)
 
 ## 시작하기
 
