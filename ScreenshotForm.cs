@@ -154,7 +154,7 @@ internal sealed class ScreenshotForm : Form
             "crop.css" => "text/css; charset=utf-8",
             "crop.js" or "geometry.mjs" or "pdf.mjs" or "sharing.mjs" or "share-manager.mjs" or
                 "share-settings.mjs" or "cloud-setup.mjs" or "app-settings.mjs" or "text-layout.mjs" or
-                "windows-ui.mjs" => "text/javascript; charset=utf-8",
+                "windows-ui.mjs" or "image-effects.mjs" => "text/javascript; charset=utf-8",
             "icons/bacon-32.png" or "icons/bacon-128.png" => "image/png",
             "_locales/en/messages.json" or "_locales/th/messages.json" or "_locales/ko/messages.json" => "application/json; charset=utf-8",
             _ => null
