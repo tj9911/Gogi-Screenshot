@@ -2,17 +2,19 @@
 <h1 align="center">Gogi Screenshot</h1>
 <p align="center"><a href="README.md">ไทย</a> · <a href="README.en.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.9.0/Gogi-Screenshot-v1.9.0-win-x64.zip">⬇ Windows용 ZIP 다운로드 · v1.9.0</a></strong></p>
+<p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.10.0/Gogi-Screenshot-v1.10.0-win-x64.zip">⬇ Windows용 ZIP 다운로드 · v1.10.0</a></strong></p>
 
 Windows에서 모니터 하나, 모든 모니터 또는 특정 창을 캡처할 수 있습니다. 이미지를 자르고 텍스트나 강조 표시를 추가한 뒤 PNG 또는 PDF로 저장하세요. 앱은 한국어, 영어, 태국어를 지원합니다.
 
-## 편집 화면 미리 보기
+**브러시**로 불투명한 선을 그리거나 **흐리게**, **모자이크**를 선택해 필요한 부분을 드래그하세요. 세 도구 모두 크기를 조절할 수 있고 **실행 취소**를 지원합니다.
+
+## 편집 화면 미리 보기 · v1.9.0
 
 ![한국어 메뉴와 텍스트 주석, 노란색 강조 표시가 있는 Gogi Screenshot v1.9.0 편집 화면](docs/images/editor-v1.9.0-ko.png)
 
 ## 시작하기
 
-1. 위 링크에서 **Gogi-Screenshot-v1.9.0-win-x64.zip**을 다운로드하고 Windows에서 **모두 압축 풀기**를 선택합니다.
+1. 위 링크에서 **Gogi-Screenshot-v1.10.0-win-x64.zip**을 다운로드하고 Windows에서 **모두 압축 풀기**를 선택합니다.
 2. 압축을 푼 폴더에서 **Gogi Screenshot.exe**를 실행합니다. `Editor` 폴더는 실행 파일 옆에 둡니다.
 3. **화면 바로 캡처**, **화면 또는 창 선택**, **모든 화면 캡처** 중에서 고릅니다. 편집기에서 바로 저장하거나 원하는 부분을 편집할 수 있습니다.
 4. **설정 → 앱 언어**에서 언어를 바꿀 수 있습니다. **단축키**에서 전역 단축키를 설정합니다.

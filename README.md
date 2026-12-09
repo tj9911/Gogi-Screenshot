@@ -2,17 +2,19 @@
 <h1 align="center">Gogi Screenshot</h1>
 <p align="center"><a href="README.md">ไทย</a> · <a href="README.en.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.9.0/Gogi-Screenshot-v1.9.0-win-x64.zip">⬇ ดาวน์โหลด ZIP สำหรับ Windows · v1.9.0</a></strong></p>
+<p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.10.0/Gogi-Screenshot-v1.10.0-win-x64.zip">⬇ ดาวน์โหลด ZIP สำหรับ Windows · v1.10.0</a></strong></p>
 
 แคปมอนิเตอร์เดียว ทุกมอนิเตอร์ หรือหน้าต่างที่เลือกบน Windows แล้วครอป ใส่ข้อความ หรือไฮไลต์ก่อนบันทึกเป็น PNG หรือ PDF แอปมีเมนูภาษาไทย อังกฤษ และเกาหลี
 
-## ตัวอย่างหน้าแก้ไข
+เลือก **แปรง** เพื่อวาดเส้นสีทึบ หรือเลือก **เบลอ** และ **โมเสค** แล้วลากระบายเฉพาะส่วน ทั้งสามเครื่องมือปรับขนาดหัวได้และใช้ **ย้อนกลับ** ได้
+
+## ตัวอย่างหน้าแก้ไข · v1.9.0
 
 ![หน้าแก้ไข Gogi Screenshot v1.9.0 เมนูภาษาไทย พร้อมข้อความและไฮไลต์สีเหลือง](docs/images/editor-v1.9.0-th.png)
 
 ## เริ่มใช้งาน
 
-1. ดาวน์โหลด **Gogi-Screenshot-v1.9.0-win-x64.zip** จากปุ่มด้านบน แล้วกด **แตกไฟล์ทั้งหมด** ใน Windows
+1. ดาวน์โหลด **Gogi-Screenshot-v1.10.0-win-x64.zip** จากปุ่มด้านบน แล้วกด **แตกไฟล์ทั้งหมด** ใน Windows
 2. เปิด **Gogi Screenshot.exe** ในโฟลเดอร์ที่แตกไว้ เก็บโฟลเดอร์ `Editor` ไว้ข้างไฟล์ EXE
 3. เลือก **แคปจอทันที**, **เลือกจอหรือหน้าต่าง** หรือ **แคปทุกจอ** เมื่อภาพเปิดขึ้น กดบันทึกได้เลย หรือแก้ไขก่อนตามต้องการ
 4. ไปที่ **การตั้งค่า → ภาษาของแอป** เพื่อเปลี่ยนภาษา หรือตั้งคีย์ลัดจากเมนู **คีย์ลัด**

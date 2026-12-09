@@ -2,17 +2,19 @@
 <h1 align="center">Gogi Screenshot</h1>
 <p align="center"><a href="README.md">ไทย</a> · <a href="README.en.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.9.0/Gogi-Screenshot-v1.9.0-win-x64.zip">⬇ Download the Windows ZIP · v1.9.0</a></strong></p>
+<p align="center"><strong><a href="https://github.com/tj9911/Gogi-Screenshot/releases/download/v1.10.0/Gogi-Screenshot-v1.10.0-win-x64.zip">⬇ Download the Windows ZIP · v1.10.0</a></strong></p>
 
 Capture one monitor, all monitors, or a specific window on Windows. Crop the image, add text or highlights, and save as PNG or PDF. The app is available in English, Thai, and Korean.
 
-## Editor preview
+Use **Brush** to draw opaque strokes, or drag **Blur** or **Mosaic** over the area you want to change. All three tools support adjustable stroke width and **Undo**.
+
+## Editor preview · v1.9.0
 
 ![Gogi Screenshot v1.9.0 editor with English menus, a text annotation, and a yellow highlight](docs/images/editor-v1.9.0-en.png)
 
 ## Get started
 
-1. Download **Gogi-Screenshot-v1.9.0-win-x64.zip** from the link above and choose **Extract All** in Windows.
+1. Download **Gogi-Screenshot-v1.10.0-win-x64.zip** from the link above and choose **Extract All** in Windows.
 2. Open **Gogi Screenshot.exe** from the extracted folder. Keep the `Editor` folder next to the EXE.
 3. Choose **Capture screen now**, **Choose screen or window**, or **Capture all screens**. The editor lets you save the image as-is or make changes first.
 4. Open **Settings → App language** to switch languages. Set global shortcuts under **Keyboard shortcuts**.
