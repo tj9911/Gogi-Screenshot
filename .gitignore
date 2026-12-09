@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+.wrangler/
+ShareService/wrangler.toml
+ShareService/.dev.vars*
+.env
+.env.*

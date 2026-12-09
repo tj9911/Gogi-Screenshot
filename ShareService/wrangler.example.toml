@@ -1,0 +1,17 @@
+name = "gogi-screenshot-share"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+[[kv_namespaces]]
+binding = "SHARES"
+id = "<KV_NAMESPACE_ID>"
+
+[[d1_databases]]
+binding = "REVOCATIONS"
+database_name = "gogi-screenshot-revocations"
+database_id = "<D1_DATABASE_ID>"

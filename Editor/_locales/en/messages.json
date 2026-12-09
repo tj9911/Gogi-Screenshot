@@ -1,0 +1,617 @@
+{
+  "ui_language": {
+    "message": "en"
+  },
+  "editor_title": {
+    "message": "Edit screenshot"
+  },
+  "save_png": {
+    "message": "Save PNG"
+  },
+  "save_pdf": {
+    "message": "Save PDF"
+  },
+  "editor_tools": {
+    "message": "Editing tools"
+  },
+  "tool_modes": {
+    "message": "Edit modes"
+  },
+  "tool_pan": {
+    "message": "Pan"
+  },
+  "tool_crop": {
+    "message": "Crop"
+  },
+  "tool_text": {
+    "message": "Text"
+  },
+  "tool_highlight": {
+    "message": "Highlight"
+  },
+  "done_crop": {
+    "message": "Apply crop"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "clear_crop": {
+    "message": "Clear crop"
+  },
+  "zoom": {
+    "message": "Zoom"
+  },
+  "zoom_out": {
+    "message": "Zoom out"
+  },
+  "zoom_level": {
+    "message": "Zoom level"
+  },
+  "zoom_in": {
+    "message": "Zoom in"
+  },
+  "fit_width": {
+    "message": "Fit width"
+  },
+  "text_format": {
+    "message": "Text layer formatting"
+  },
+  "bold": {
+    "message": "Bold"
+  },
+  "italic": {
+    "message": "Italic"
+  },
+  "underline": {
+    "message": "Underline"
+  },
+  "edit_text": {
+    "message": "Edit text"
+  },
+  "finish_text": {
+    "message": "Done editing text"
+  },
+  "text_color": {
+    "message": "Text color"
+  },
+  "box_color": {
+    "message": "Box background"
+  },
+  "use_box_background": {
+    "message": "Use box background"
+  },
+  "highlight_color": {
+    "message": "Highlight color"
+  },
+  "preview": {
+    "message": "Preview"
+  },
+  "full_page_image": {
+    "message": "Full screenshot"
+  },
+  "image_text": {
+    "message": "Text on image"
+  },
+  "type_text": {
+    "message": "Type text…"
+  },
+  "hint_pan": {
+    "message": "Drag the image or use the scroll wheel to move around."
+  },
+  "hint_crop": {
+    "message": "Drag to select an area, then choose Apply crop to preview it."
+  },
+  "hint_text": {
+    "message": "Drag to create a text box. Drag the box to move it or pull a corner to resize the text."
+  },
+  "hint_highlight": {
+    "message": "Drag to highlight or click an existing stroke to change its color."
+  },
+  "crop_dimensions": {
+    "message": "Cropped area $width$ × $height$ px",
+    "placeholders": {
+      "width": {
+        "content": "$1"
+      },
+      "height": {
+        "content": "$2"
+      }
+    }
+  },
+  "full_dimensions": {
+    "message": "Full image $width$ × $height$ px",
+    "placeholders": {
+      "width": {
+        "content": "$1"
+      },
+      "height": {
+        "content": "$2"
+      }
+    }
+  },
+  "crop_cleared": {
+    "message": "Showing the full image again"
+  },
+  "crop_applied": {
+    "message": "Showing the cropped image"
+  },
+  "crop_selected": {
+    "message": "Area selected. Choose Apply crop to preview it."
+  },
+  "text_saved": {
+    "message": "Text saved on the image"
+  },
+  "undone": {
+    "message": "Change undone"
+  },
+  "highlight_changed": {
+    "message": "Highlight color changed"
+  },
+  "highlight_selected": {
+    "message": "Highlight selected. You can change its color."
+  },
+  "highlight_added": {
+    "message": "Highlight added"
+  },
+  "export_preparing": {
+    "message": "Preparing $format$…",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "export_pdf_progress": {
+    "message": "Preparing PDF page $page$ of $total$…",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "export_failed": {
+    "message": "Couldn't save $format$. Try again or select a smaller area.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "capture_ready": {
+    "message": "Screenshot ready to edit or save"
+  },
+  "error_generic": {
+    "message": "Could not open the screenshot. Take a new screenshot to try again."
+  },
+  "error_large_image": {
+    "message": "This image is too large. Try a lower display resolution or a smaller window."
+  },
+  "error_frame_unavailable": {
+    "message": "Windows could not capture this source. Make sure it is open and visible, then try again."
+  },
+  "error_frame_timeout": {
+    "message": "Windows did not deliver an image. Make sure the window is open and visible, then try again."
+  },
+  "windows_capture_choose": {
+    "message": "Choose screen or window"
+  },
+  "windows_capture_new": {
+    "message": "New screenshot"
+  },
+  "windows_choosing": {
+    "message": "Choose a monitor or window in the Windows picker…"
+  },
+  "windows_capture_missing": {
+    "message": "The selected source closed or stopped showing an image. Open it and try again."
+  },
+  "windows_capture_resized": {
+    "message": "The source changed size during capture. Try again once its size is stable."
+  },
+  "windows_capture_unsupported": {
+    "message": "Screen capture is unavailable in this Windows session."
+  },
+  "windows_choose_save_path": {
+    "message": "Choose where to save the $format$ file…",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "windows_saved": {
+    "message": "$format$ saved",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "windows_save_cancelled": {
+    "message": "Save cancelled"
+  },
+  "share_button": {
+    "message": "Copy link"
+  },
+  "share_note": {
+    "message": "Share an encrypted copy of the current image. Anyone with the full link can open it while sharing is active."
+  },
+  "share_hours": {
+    "message": "Link expires in"
+  },
+  "share_hour_1": {
+    "message": "1 hour"
+  },
+  "share_hour_6": {
+    "message": "6 hours"
+  },
+  "share_hour_24": {
+    "message": "24 hours"
+  },
+  "share_hour_72": {
+    "message": "72 hours"
+  },
+  "share_result": {
+    "message": "Share link"
+  },
+  "share_close": {
+    "message": "Close"
+  },
+  "share_code_note": {
+    "message": "When you shorten the link, your Cloudflare Worker stores this image’s key for the lifetime of the link."
+  },
+  "share_shorten": {
+    "message": "Shorten link"
+  },
+  "share_shortening": {
+    "message": "Shortening the link…"
+  },
+  "share_shorten_failed": {
+    "message": "Could not shorten the link. Try again or use the full link you copied."
+  },
+  "share_copy_again": {
+    "message": "Copy again"
+  },
+  "share_submit": {
+    "message": "Share and copy link"
+  },
+  "share_uploading": {
+    "message": "Encrypting and uploading the image…"
+  },
+  "share_copied": {
+    "message": "Link copied. Expires $expires$.",
+    "placeholders": {
+      "expires": {
+        "content": "$1"
+      }
+    }
+  },
+  "share_copy_failed": {
+    "message": "Couldn't copy to the clipboard. Copy the link from the field above."
+  },
+  "share_unconfigured": {
+    "message": "Connect your Worker in Sharing settings first."
+  },
+  "share_too_large": {
+    "message": "The image exceeds the 20 MB sharing limit. Try a smaller crop or save a PNG."
+  },
+  "share_unavailable": {
+    "message": "Couldn't create a link. Check your connection and try again."
+  },
+  "share_no_expiry": {
+    "message": "Never expires"
+  },
+  "share_manager_title": {
+    "message": "Shared links"
+  },
+  "share_manager_hint": {
+    "message": "Revoke a link to delete its image from Cloudflare. Links with an expiry are removed from this list after they expire."
+  },
+  "share_history_empty": {
+    "message": "No active links from this Windows account."
+  },
+  "share_legacy_link": {
+    "message": "Revoke an earlier link"
+  },
+  "share_legacy_hint": {
+    "message": "Paste a Gogi Screenshot link"
+  },
+  "share_revoke": {
+    "message": "Revoke sharing"
+  },
+  "share_history_loading": {
+    "message": "Loading shared links…"
+  },
+  "share_history_failed": {
+    "message": "Couldn't load shared links from this Windows account."
+  },
+  "share_revoking": {
+    "message": "Revoking the link and deleting its image…"
+  },
+  "share_revoked": {
+    "message": "Link revoked and image deleted."
+  },
+  "share_revoke_failed": {
+    "message": "Couldn't finish revoking this link. Try again."
+  },
+  "share_invalid_link": {
+    "message": "Enter a valid link from your Gogi Screenshot share service."
+  },
+  "share_manager_copied": {
+    "message": "Link copied."
+  },
+  "share_manager_copy_failed": {
+    "message": "Couldn't copy this link to the clipboard. Try again."
+  },
+  "share_closed_link": {
+    "message": "This link has expired or was revoked."
+  },
+  "share_copied_no_expiry": {
+    "message": "Link copied. It stays active until you revoke it."
+  },
+  "share_unconfirmed": {
+    "message": "Upload status unconfirmed"
+  },
+  "share_expires_at": {
+    "message": "Expires $expires$",
+    "placeholders": {
+      "expires": {
+        "content": "$1"
+      }
+    }
+  },
+  "share_settings_connect": {
+    "message": "Connect Cloudflare"
+  },
+  "share_settings_title": {
+    "message": "Sharing settings"
+  },
+  "share_settings_hint": {
+    "message": "Connect the Gogi Screenshot Worker in your Cloudflare account. Test the connection before saving."
+  },
+  "share_settings_viewer": {
+    "message": "Short-link address (optional)"
+  },
+  "share_settings_viewer_invalid": {
+    "message": "Enter the viewer's HTTPS address without a path."
+  },
+  "share_viewer_unavailable": {
+    "message": "The short-link viewer is unavailable or points to a different Worker. Check the short-link address and try again."
+  },
+  "cloud_setup_title": {
+    "message": "Set up Cloudflare automatically"
+  },
+  "cloud_setup_intro": {
+    "message": "Create the Worker, image storage, and Pages viewer in the selected Cloudflare account. The setup token is used only during this process."
+  },
+  "cloud_setup_open_tokens": {
+    "message": "Open the API Tokens page"
+  },
+  "cloud_setup_permissions_title": {
+    "message": "API token permissions"
+  },
+  "cloud_setup_permissions_guide": {
+    "message": "Choose Create Token, then Create Custom Token. Use these account-level permissions and restrict the token to the account you want to set up."
+  },
+  "cloud_setup_token": {
+    "message": "Cloudflare setup API token"
+  },
+  "cloud_setup_load_accounts": {
+    "message": "Find accounts"
+  },
+  "cloud_setup_account": {
+    "message": "Cloudflare account"
+  },
+  "cloud_setup_project": {
+    "message": "Viewer project name"
+  },
+  "cloud_setup_project_hint": {
+    "message": "This name is used for the pages.dev address of future share links."
+  },
+  "cloud_setup_provision": {
+    "message": "Create services and connect"
+  },
+  "cloud_setup_saved": {
+    "message": "Sharing is configured. Short links will use $viewer$.",
+    "placeholders": {"viewer":{"content":"$1"}}
+  },
+  "cloud_step_account": {
+    "message": "Checking the Cloudflare account"
+  },
+  "cloud_step_subdomain": {
+    "message": "Preparing the Worker address"
+  },
+  "cloud_step_storage": {
+    "message": "Preparing image storage and the database"
+  },
+  "cloud_step_worker": {
+    "message": "Deploying the Worker"
+  },
+  "cloud_step_pages": {
+    "message": "Preparing and deploying the Pages viewer"
+  },
+  "cloud_step_verify": {
+    "message": "Checking the connection before saving"
+  },
+  "cloud_setup_permissions": {
+    "message": "The token cannot access this account or is missing permissions. Check the permission list and retry."
+  },
+  "cloud_setup_no_accounts": {
+    "message": "This API token could not access any accounts."
+  },
+  "cloud_setup_account_invalid": {
+    "message": "Choose a Cloudflare account accessible with this token."
+  },
+  "cloud_setup_project_invalid": {
+    "message": "Use 3–24 lowercase letters or digits. Hyphens may appear between them."
+  },
+  "cloud_setup_token_invalid": {
+    "message": "Enter an API token created in Cloudflare."
+  },
+  "cloud_setup_name_used": {
+    "message": "This account already has a Pages project with that name. Choose a different name."
+  },
+  "cloud_setup_api": {
+    "message": "Cloudflare returned an error while $step$.",
+    "placeholders": {"step":{"content":"$1"}}
+  },
+  "cloud_setup_api_code": {
+    "message": "Cloudflare returned error $code$ while $step$.",
+    "placeholders": {"step":{"content":"$1"},"code":{"content":"$2"}}
+  },
+  "cloud_setup_deploy_failed": {
+    "message": "The Pages deployment failed. Retry with the same account and project name."
+  },
+  "cloud_setup_pending": {
+    "message": "The service is still getting ready. Retry with the same account and project name to continue."
+  },
+  "cloud_setup_busy": {
+    "message": "Setup is running for this account in another window. Wait for it to finish and retry."
+  },
+  "cloud_setup_disk": {
+    "message": "Windows could not save the setup information."
+  },
+  "cloud_setup_network": {
+    "message": "Cloudflare could not be reached. Check your connection and retry."
+  },
+  "cloud_setup_browser_error": {
+    "message": "Could not open the API Tokens page. Open API Tokens in your Cloudflare account."
+  },
+  "share_settings_url": {
+    "message": "Worker URL"
+  },
+  "share_settings_token": {
+    "message": "Gogi Screenshot upload token"
+  },
+  "share_settings_guide": {
+    "message": "To create a Worker, follow ShareService/README.md included with the app."
+  },
+  "share_settings_in_use": {
+    "message": "Saved Worker: $endpoint$",
+    "placeholders": {
+      "endpoint": {
+        "content": "$1"
+      }
+    }
+  },
+  "share_settings_not_connected": {
+    "message": "Sharing has not been configured for this Windows user."
+  },
+  "share_settings_existing_token": {
+    "message": "Leave blank to keep the saved token for this Worker"
+  },
+  "share_settings_test": {
+    "message": "Test connection"
+  },
+  "share_settings_save": {
+    "message": "Save settings"
+  },
+  "share_settings_testing": {
+    "message": "Checking the Worker…"
+  },
+  "share_settings_saved": {
+    "message": "Sharing settings saved."
+  },
+  "share_settings_works": {
+    "message": "Connection works. You can save these settings."
+  },
+  "share_settings_load_failed": {
+    "message": "Couldn't load sharing settings."
+  },
+  "share_settings_invalid_url": {
+    "message": "Enter an HTTPS Worker URL without a path or query."
+  },
+  "share_settings_invalid_token": {
+    "message": "Enter the 43-character upload token for this Worker."
+  },
+  "share_settings_worker_mismatch": {
+    "message": "This endpoint did not identify itself as a current Gogi Screenshot Worker. Check the URL or update the Worker."
+  },
+  "share_settings_token_rejected": {
+    "message": "The Worker rejected the upload token. Check the token for this Worker."
+  },
+  "share_settings_connection_failed": {
+    "message": "Couldn't reach or verify the sharing service. Try again."
+  },
+  "share_settings_write_failed": {
+    "message": "Couldn't save the settings for this Windows user."
+  },
+  "windows_capture_all": {
+    "message": "Capture all screens"
+  },
+  "windows_capture_all_hint": {
+    "message": "Combine all monitors into one image"
+  },
+  "windows_capturing_all": {
+    "message": "Capturing and combining all screens…"
+  },
+  "windows_capture_all_ready": {
+    "message": "Capture complete ($count$ displays).",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "windows_capture_all_failed": {
+    "message": "Could not capture every screen. Check that the displays are on, then try again."
+  },
+  "windows_capture_layout_changed": {
+    "message": "The display layout changed during capture. Try again once the layout is stable."
+  },
+  "windows_capture_instant": {
+    "message": "Capture screen now"
+  },
+  "windows_capture_instant_hint": {
+    "message": "Capture the monitor under the mouse"
+  },
+  "windows_capture_select_hint": {
+    "message": "Select a source in the Windows picker"
+  },
+  "windows_capturing_instant": {
+    "message": "Capturing the monitor…"
+  },
+  "settings_title": {
+    "message": "Settings"
+  },
+  "shortcuts_title": {
+    "message": "Keyboard shortcuts"
+  },
+  "shortcuts_hint": {
+    "message": "Click a field and press a shortcut. Use Ctrl or Alt with a letter, number or F1–F11. Shortcuts work while Gogi Screenshot is open."
+  },
+  "shortcuts_clear": {
+    "message": "Clear"
+  },
+  "shortcuts_save": {
+    "message": "Save shortcuts"
+  },
+  "shortcuts_disabled": {
+    "message": "Disabled"
+  },
+  "shortcuts_invalid": {
+    "message": "Press Ctrl or Alt with a letter, number or F1–F11."
+  },
+  "shortcuts_duplicate": {
+    "message": "Choose a different shortcut for each action."
+  },
+  "shortcuts_conflict": {
+    "message": "A shortcut is already in use by Windows or another app. Try a different combination."
+  },
+  "shortcuts_saved": {
+    "message": "Shortcuts saved. Close settings to use them."
+  },
+  "shortcuts_in_use": {
+    "message": "Another Gogi Screenshot window is editing shortcuts."
+  },
+  "shortcuts_error": {
+    "message": "Couldn't load or save keyboard shortcuts."
+  },
+  "language_label": {
+    "message": "App language"
+  },
+  "language_windows": {
+    "message": "Use Windows language"
+  },
+  "language_save_failed": {
+    "message": "Couldn't save the language preference."
+  }
+}

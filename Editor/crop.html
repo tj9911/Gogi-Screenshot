@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <title>Gogi Screenshot</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/bacon-32.png">
+  <link rel="stylesheet" href="crop.css">
+  <script type="module" src="crop.js"></script>
+</head>
+<body>
+  <main>
+    <header class="top" id="editor-header" hidden>
+      <div class="identity">
+        <span class="brand">GOGI SCREENSHOT</span>
+        <h1 data-i18n="editor_title"></h1>
+      </div>
+      <div class="actions">
+        <button id="capture-new" type="button" data-i18n="windows_capture_new"></button>
+        <button id="capture-all-editor" type="button" data-i18n="windows_capture_all"></button>
+        <button id="share-open" type="button" data-i18n="share_button" disabled></button>
+        <button id="settings-editor" type="button" data-i18n="settings_title"></button>
+        <button id="save-png" class="primary" data-i18n="save_png" disabled></button>
+        <button id="save-pdf" data-i18n="save_pdf" disabled></button>
+      </div>
+    </header>
+    <section class="home" id="home">
+      <button class="home-settings" id="settings-home" type="button">
+        <span aria-hidden="true">⚙</span><span data-i18n="settings_title"></span>
+      </button>
+      <div class="home-content">
+        <img class="home-icon" src="icons/bacon-128.png" width="64" height="64" alt="">
+        <h1>Gogi Screenshot</h1>
+        <div class="capture-choices">
+          <button id="capture-instant" type="button" class="capture-choice instant-choice">
+            <span class="capture-symbol monitor-symbol" aria-hidden="true"></span>
+            <strong data-i18n="windows_capture_instant"></strong>
+            <span data-i18n="windows_capture_instant_hint"></span>
+          </button>
+          <button id="capture-home" type="button" class="capture-choice">
+            <span class="capture-symbol selection-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <strong data-i18n="windows_capture_choose"></strong>
+            <span data-i18n="windows_capture_select_hint"></span>
+          </button>
+          <button id="capture-all" type="button" class="capture-choice">
+            <span class="capture-symbol group-symbol" aria-hidden="true"><i></i><i></i></span>
+            <strong data-i18n="windows_capture_all"></strong>
+            <span data-i18n="windows_capture_all_hint"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <div id="workspace" hidden>
+      <div class="toolbar" data-i18n-aria="editor_tools">
+        <div class="tools" role="group" data-i18n-aria="tool_modes">
+          <button type="button" data-tool="pan" data-i18n="tool_pan" aria-pressed="true"></button>
+          <button type="button" data-tool="crop" data-i18n="tool_crop" aria-pressed="false"></button>
+          <button type="button" data-tool="text" data-i18n="tool_text" aria-pressed="false"></button>
+          <button type="button" data-tool="highlight" data-i18n="tool_highlight" aria-pressed="false"></button>
+        </div>
+        <div class="tools">
+          <button id="done-crop" class="primary" data-i18n="done_crop" hidden disabled></button>
+          <button id="undo" data-i18n="undo" disabled></button>
+          <button id="reset" data-i18n="clear_crop" disabled></button>
+        </div>
+        <div class="tools zoom" role="group" data-i18n-aria="zoom">
+          <button id="zoom-out" data-i18n-aria="zoom_out">−</button>
+          <output id="zoom-level" data-i18n-aria="zoom_level">100%</output>
+          <button id="zoom-in" data-i18n-aria="zoom_in">+</button>
+          <button id="fit" data-i18n="fit_width"></button>
+        </div>
+      </div>
+      <div class="guidance">
+        <div id="text-options" class="tools" role="group" data-i18n-aria="text_format" hidden>
+          <button type="button" data-format="bold" aria-pressed="false" data-i18n-aria="bold" data-i18n-title="bold">B</button>
+          <button type="button" data-format="italic" aria-pressed="false" data-i18n-aria="italic" data-i18n-title="italic">I</button>
+          <button type="button" data-format="underline" aria-pressed="false" data-i18n-aria="underline" data-i18n-title="underline">U</button>
+          <button id="edit-text" type="button" data-i18n="edit_text"></button>
+          <label class="color-field"><span data-i18n="text_color"></span> <input id="text-color" type="color" value="#10202a"></label>
+          <label class="color-field"><span data-i18n="box_color"></span> <input id="text-background" type="color" value="#ffffff"></label>
+          <label class="color-field"><input id="text-fill" type="checkbox"> <span data-i18n="use_box_background"></span></label>
+        </div>
+        <div id="highlight-options" class="tools" hidden>
+          <label class="color-field"><span data-i18n="highlight_color"></span> <input id="highlight-color" type="color" value="#ffdc19"></label>
+        </div>
+        <span id="hint"></span>
+      </div>
+      <div class="preview" id="preview" tabindex="0" data-i18n-aria="preview">
+        <div id="frame" data-tool="pan">
+          <div id="scene">
+            <img id="shot" data-i18n-alt="full_page_image" draggable="false">
+            <svg id="annotations" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+            <div id="box" hidden></div>
+            <div id="layer-box" hidden>
+              <textarea id="text-input" rows="1" maxlength="600" spellcheck="false" autocomplete="off"
+                data-i18n-aria="image_text" data-i18n-placeholder="type_text" hidden></textarea>
+              <span class="layer-handle" data-corner="nw" aria-hidden="true"></span>
+              <span class="layer-handle" data-corner="ne" aria-hidden="true"></span>
+              <span class="layer-handle" data-corner="sw" aria-hidden="true"></span>
+              <span class="layer-handle" data-corner="se" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span id="status" role="status"></span>
+      <span id="dimensions"></span>
+    </div>
+  </main>
+  <dialog id="share-dialog" aria-labelledby="share-title" aria-describedby="share-note">
+    <h2 id="share-title" data-i18n="share_button"></h2>
+    <p id="share-note" data-i18n="share_note"></p>
+    <div class="share-controls">
+      <label for="share-hours" data-i18n="share_hours"></label>
+      <select id="share-hours">
+        <option value="1" data-i18n="share_hour_1"></option>
+        <option value="6" data-i18n="share_hour_6"></option>
+        <option value="24" data-i18n="share_hour_24" selected></option>
+        <option value="72" data-i18n="share_hour_72"></option>
+        <option value="never" data-i18n="share_no_expiry"></option>
+      </select>
+    </div>
+    <p id="share-status" role="status"></p>
+    <label id="share-result-label" for="share-result" data-i18n="share_result" hidden></label>
+    <input id="share-result" type="url" readonly spellcheck="false" hidden>
+    <p id="share-code-note" data-i18n="share_code_note" hidden></p>
+    <div class="actions">
+      <button type="button" id="share-close" data-i18n="share_close"></button>
+      <button type="button" id="share-settings-edit" data-i18n="settings_title"></button>
+      <button type="button" id="share-copy-again" data-i18n="share_copy_again" hidden></button>
+      <button type="button" id="share-shorten" class="primary" data-i18n="share_shorten" hidden></button>
+      <button type="button" id="share-submit" class="primary" data-i18n="share_submit"></button>
+    </div>
+  </dialog>
+  <dialog id="app-settings" class="settings-dialog" aria-labelledby="app-settings-title">
+    <h2 id="app-settings-title" data-i18n="settings_title"></h2>
+    <div class="language-setting">
+      <label for="settings-language" data-i18n="language_label"></label>
+      <select id="settings-language">
+        <option value="system" data-i18n="language_windows"></option>
+        <option value="th" lang="th">ไทย</option>
+        <option value="en" lang="en">English</option>
+        <option value="ko" lang="ko">한국어</option>
+      </select>
+    </div>
+    <p id="language-status" role="status"></p>
+    <div class="settings-menu">
+      <button type="button" id="settings-shortcuts" data-i18n="shortcuts_title"></button>
+      <button type="button" id="settings-cloudflare" data-i18n="share_settings_connect"></button>
+      <button type="button" id="settings-links" data-i18n="share_manager_title"></button>
+    </div>
+    <div class="actions"><button type="button" id="settings-close" data-i18n="share_close"></button></div>
+  </dialog>
+  <dialog id="shortcut-settings" class="settings-dialog" aria-labelledby="shortcut-settings-title">
+    <h2 id="shortcut-settings-title" data-i18n="shortcuts_title"></h2>
+    <p data-i18n="shortcuts_hint"></p>
+    <form id="shortcut-settings-form">
+      <label for="shortcut-instant" data-i18n="windows_capture_instant"></label>
+      <div class="shortcut-field">
+        <input id="shortcut-instant" type="text" readonly autocomplete="off">
+        <button type="button" id="shortcut-clear-instant" data-i18n="shortcuts_clear"></button>
+      </div>
+      <label for="shortcut-select" data-i18n="windows_capture_choose"></label>
+      <div class="shortcut-field">
+        <input id="shortcut-select" type="text" readonly autocomplete="off">
+        <button type="button" id="shortcut-clear-select" data-i18n="shortcuts_clear"></button>
+      </div>
+      <p id="shortcut-settings-status" role="status"></p>
+      <div class="actions">
+        <button type="button" id="shortcut-settings-close" data-i18n="share_close"></button>
+        <button type="submit" id="shortcut-settings-save" class="primary" data-i18n="shortcuts_save"></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="share-settings" aria-labelledby="share-settings-title">
+    <h2 id="share-settings-title" data-i18n="share_settings_title"></h2>
+    <p data-i18n="share_settings_hint"></p>
+    <p id="share-settings-current"></p>
+    <button type="button" id="share-settings-auto" class="primary" data-i18n="cloud_setup_title"></button>
+    <form id="share-settings-form" autocomplete="off" novalidate>
+      <label for="share-settings-url" data-i18n="share_settings_url"></label>
+      <input id="share-settings-url" type="url" autocomplete="off" maxlength="512"
+        spellcheck="false" placeholder="https://your-worker.workers.dev">
+      <label for="share-settings-token" data-i18n="share_settings_token"></label>
+      <input id="share-settings-token" type="password" autocomplete="off" maxlength="100" spellcheck="false">
+      <label for="share-settings-viewer" data-i18n="share_settings_viewer"></label>
+      <input id="share-settings-viewer" type="url" autocomplete="off" maxlength="512" spellcheck="false" placeholder="https://gogi-screenshot.pages.dev">
+      <p id="share-settings-guide" data-i18n="share_settings_guide"></p>
+      <p id="share-settings-status" role="status"></p>
+      <div class="actions">
+        <button type="button" id="share-settings-close" data-i18n="share_close"></button>
+        <button type="button" id="share-settings-test" data-i18n="share_settings_test"></button>
+        <button type="submit" id="share-settings-save" class="primary" data-i18n="share_settings_save"></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="cloud-setup" class="settings-dialog" aria-labelledby="cloud-setup-title">
+    <h2 id="cloud-setup-title" data-i18n="cloud_setup_title"></h2>
+    <p data-i18n="cloud_setup_intro"></p>
+    <button id="cloud-setup-browser" type="button" data-i18n="cloud_setup_open_tokens"></button>
+    <details>
+      <summary data-i18n="cloud_setup_permissions_title"></summary>
+      <p data-i18n="cloud_setup_permissions_guide"></p>
+      <ul>
+        <li>Account Settings → Read</li>
+        <li>Workers Scripts → Edit</li>
+        <li>Workers KV Storage → Edit</li>
+        <li>D1 → Edit</li>
+        <li>Cloudflare Pages → Edit</li>
+      </ul>
+    </details>
+    <form id="cloud-setup-form" autocomplete="off">
+      <label for="cloud-setup-token" data-i18n="cloud_setup_token"></label>
+      <input id="cloud-setup-token" type="password" autocomplete="off" spellcheck="false" required maxlength="256">
+      <button id="cloud-setup-accounts" type="button" data-i18n="cloud_setup_load_accounts"></button>
+      <div id="cloud-setup-details" hidden>
+        <label for="cloud-setup-account" data-i18n="cloud_setup_account"></label>
+        <select id="cloud-setup-account" required></select>
+        <label for="cloud-setup-project" data-i18n="cloud_setup_project"></label>
+        <input id="cloud-setup-project" type="text" required minlength="3" maxlength="24"
+          pattern="[a-z0-9][a-z0-9\-]{1,22}[a-z0-9]" autocapitalize="off" spellcheck="false">
+        <p data-i18n="cloud_setup_project_hint"></p>
+      </div>
+      <p id="cloud-setup-status" role="status"></p>
+      <div class="actions">
+        <button id="cloud-setup-close" type="button" data-i18n="share_close"></button>
+        <button id="cloud-setup-submit" type="submit" class="primary" data-i18n="cloud_setup_provision" hidden></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="share-manager" aria-labelledby="share-manager-title">
+    <h2 id="share-manager-title" data-i18n="share_manager_title"></h2>
+    <p data-i18n="share_manager_hint"></p>
+    <ul id="share-history"></ul>
+    <p id="share-empty" data-i18n="share_history_empty" hidden></p>
+    <form id="share-revoke-form">
+      <label for="share-revoke-link" data-i18n="share_legacy_link"></label>
+      <div class="share-controls">
+        <input id="share-revoke-link" type="url" required spellcheck="false" maxlength="512" data-i18n-placeholder="share_legacy_hint">
+        <button type="submit" id="share-revoke-existing" data-i18n="share_revoke"></button>
+      </div>
+    </form>
+    <p id="share-manager-status" role="status"></p>
+    <div class="actions">
+      <button type="button" id="share-manager-close" data-i18n="share_close"></button>
+    </div>
+  </dialog>
+</body>
+</html>

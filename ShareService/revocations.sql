@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS revoked_shares (
+    id TEXT PRIMARY KEY,
+    revoked_at INTEGER NOT NULL
+) WITHOUT ROWID;

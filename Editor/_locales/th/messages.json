@@ -1,0 +1,617 @@
+{
+  "ui_language": {
+    "message": "th"
+  },
+  "editor_title": {
+    "message": "แก้ไขภาพที่แคป"
+  },
+  "save_png": {
+    "message": "บันทึก PNG"
+  },
+  "save_pdf": {
+    "message": "บันทึก PDF"
+  },
+  "editor_tools": {
+    "message": "เครื่องมือแก้ไข"
+  },
+  "tool_modes": {
+    "message": "โหมดแก้ไข"
+  },
+  "tool_pan": {
+    "message": "เลื่อนภาพ"
+  },
+  "tool_crop": {
+    "message": "ครอป"
+  },
+  "tool_text": {
+    "message": "ข้อความ"
+  },
+  "tool_highlight": {
+    "message": "ไฮไลต์"
+  },
+  "done_crop": {
+    "message": "ใช้กรอบครอป"
+  },
+  "undo": {
+    "message": "ย้อนกลับ"
+  },
+  "clear_crop": {
+    "message": "ล้างครอป"
+  },
+  "zoom": {
+    "message": "ซูม"
+  },
+  "zoom_out": {
+    "message": "ซูมออก"
+  },
+  "zoom_level": {
+    "message": "ระดับซูม"
+  },
+  "zoom_in": {
+    "message": "ซูมเข้า"
+  },
+  "fit_width": {
+    "message": "พอดีกว้าง"
+  },
+  "text_format": {
+    "message": "รูปแบบเลเยอร์ข้อความ"
+  },
+  "bold": {
+    "message": "ตัวหนา"
+  },
+  "italic": {
+    "message": "ตัวเอียง"
+  },
+  "underline": {
+    "message": "ขีดเส้นใต้"
+  },
+  "edit_text": {
+    "message": "แก้ข้อความ"
+  },
+  "finish_text": {
+    "message": "เสร็จสิ้นข้อความ"
+  },
+  "text_color": {
+    "message": "สีตัวอักษร"
+  },
+  "box_color": {
+    "message": "สีพื้นกล่อง"
+  },
+  "use_box_background": {
+    "message": "ใช้พื้นกล่อง"
+  },
+  "highlight_color": {
+    "message": "สีไฮไลต์"
+  },
+  "preview": {
+    "message": "ภาพตัวอย่าง"
+  },
+  "full_page_image": {
+    "message": "ภาพที่แคปทั้งภาพ"
+  },
+  "image_text": {
+    "message": "ข้อความบนภาพ"
+  },
+  "type_text": {
+    "message": "พิมพ์ข้อความ…"
+  },
+  "hint_pan": {
+    "message": "ลากภาพหรือใช้ล้อเมาส์เพื่อเลื่อน"
+  },
+  "hint_crop": {
+    "message": "ลากกรอบครอป แล้วกดใช้กรอบครอปเพื่อดูภาพหลังตัด"
+  },
+  "hint_text": {
+    "message": "ลากสร้างกล่องแล้วพิมพ์ ลากกล่องเพื่อย้าย หรือลากมุมเพื่อปรับขนาดตัวอักษร"
+  },
+  "hint_highlight": {
+    "message": "ลากเพื่อระบายไฮไลต์ หรือคลิกเส้นเดิมเพื่อเปลี่ยนสี"
+  },
+  "crop_dimensions": {
+    "message": "พื้นที่ครอป $width$ × $height$ px",
+    "placeholders": {
+      "width": {
+        "content": "$1"
+      },
+      "height": {
+        "content": "$2"
+      }
+    }
+  },
+  "full_dimensions": {
+    "message": "ภาพเต็ม $width$ × $height$ พิกเซล",
+    "placeholders": {
+      "width": {
+        "content": "$1"
+      },
+      "height": {
+        "content": "$2"
+      }
+    }
+  },
+  "crop_cleared": {
+    "message": "กลับมาแสดงภาพเต็มแล้ว"
+  },
+  "crop_applied": {
+    "message": "แสดงภาพหลังตัดแล้ว"
+  },
+  "crop_selected": {
+    "message": "เลือกพื้นที่แล้ว กดใช้กรอบครอปเพื่อดูภาพหลังตัด"
+  },
+  "text_saved": {
+    "message": "บันทึกข้อความบนภาพแล้ว"
+  },
+  "undone": {
+    "message": "ย้อนกลับแล้ว"
+  },
+  "highlight_changed": {
+    "message": "เปลี่ยนสีไฮไลต์แล้ว"
+  },
+  "highlight_selected": {
+    "message": "เลือกไฮไลต์แล้ว เปลี่ยนสีได้"
+  },
+  "highlight_added": {
+    "message": "เพิ่มไฮไลต์แล้ว"
+  },
+  "export_preparing": {
+    "message": "กำลังเตรียม $format$…",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "export_pdf_progress": {
+    "message": "กำลังเตรียม PDF หน้า $page$ / $total$",
+    "placeholders": {
+      "page": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "export_failed": {
+    "message": "บันทึก $format$ ไม่สำเร็จ ลองบันทึกอีกครั้งหรือเลือกพื้นที่เล็กลง",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "capture_ready": {
+    "message": "ภาพพร้อมแก้ไขหรือบันทึก"
+  },
+  "error_generic": {
+    "message": "เปิดภาพที่แคปไม่ได้ ลองแคปภาพใหม่"
+  },
+  "error_large_image": {
+    "message": "ภาพใหญ่เกินขนาดที่รองรับ ลองลดความละเอียดของจอหรือย่อขนาดหน้าต่าง"
+  },
+  "error_frame_unavailable": {
+    "message": "Windows แคปภาพจากแหล่งนี้ไม่ได้ เปิดหน้าต่างให้มองเห็นแล้วลองใหม่"
+  },
+  "error_frame_timeout": {
+    "message": "รอภาพจาก Windows นานเกินไป เปิดหน้าต่างให้มองเห็นแล้วลองใหม่"
+  },
+  "windows_capture_choose": {
+    "message": "เลือกจอหรือหน้าต่าง"
+  },
+  "windows_capture_new": {
+    "message": "ภาพใหม่"
+  },
+  "windows_choosing": {
+    "message": "เลือกมอนิเตอร์หรือหน้าต่างในกล่องของ Windows…"
+  },
+  "windows_capture_missing": {
+    "message": "หน้าต่างถูกปิดหรือหยุดแสดงภาพ เปิดหน้าต่างแล้วลองใหม่"
+  },
+  "windows_capture_resized": {
+    "message": "แหล่งภาพเปลี่ยนขนาดระหว่างแคป รอให้ขนาดคงที่แล้วลองใหม่"
+  },
+  "windows_capture_unsupported": {
+    "message": "เซสชัน Windows นี้ไม่รองรับการแคปหน้าจอ"
+  },
+  "windows_choose_save_path": {
+    "message": "เลือกตำแหน่งบันทึกไฟล์ $format$…",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "windows_saved": {
+    "message": "บันทึก $format$ แล้ว",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "windows_save_cancelled": {
+    "message": "ยกเลิกการบันทึกแล้ว"
+  },
+  "share_button": {
+    "message": "คัดลอกลิงก์"
+  },
+  "share_note": {
+    "message": "แชร์สำเนาภาพล่าสุดแบบเข้ารหัส ผู้ที่มีลิงก์เต็มจะเปิดดูได้ตราบที่ลิงก์ยังใช้งานอยู่"
+  },
+  "share_hours": {
+    "message": "ลิงก์หมดอายุใน"
+  },
+  "share_hour_1": {
+    "message": "1 ชั่วโมง"
+  },
+  "share_hour_6": {
+    "message": "6 ชั่วโมง"
+  },
+  "share_hour_24": {
+    "message": "24 ชั่วโมง"
+  },
+  "share_hour_72": {
+    "message": "72 ชั่วโมง"
+  },
+  "share_result": {
+    "message": "ลิงก์แชร์"
+  },
+  "share_close": {
+    "message": "ปิด"
+  },
+  "share_code_note": {
+    "message": "เมื่อกดทำลิงก์ให้สั้น Worker ในบัญชี Cloudflare ของคุณจะเก็บกุญแจเปิดภาพนี้ไว้ตามอายุของลิงก์"
+  },
+  "share_shorten": {
+    "message": "ทำลิงก์ให้สั้น"
+  },
+  "share_shortening": {
+    "message": "กำลังทำลิงก์ให้สั้น…"
+  },
+  "share_shorten_failed": {
+    "message": "ทำลิงก์ให้สั้นไม่ได้ ลองอีกครั้งหรือใช้ลิงก์เต็มที่คัดลอกไว้"
+  },
+  "share_copy_again": {
+    "message": "คัดลอกอีกครั้ง"
+  },
+  "share_submit": {
+    "message": "แชร์และคัดลอกลิงก์"
+  },
+  "share_uploading": {
+    "message": "กำลังเข้ารหัสและอัปโหลดภาพ…"
+  },
+  "share_copied": {
+    "message": "คัดลอกลิงก์แล้ว หมดอายุ $expires$",
+    "placeholders": {
+      "expires": {
+        "content": "$1"
+      }
+    }
+  },
+  "share_copy_failed": {
+    "message": "คัดลอกลงคลิปบอร์ดไม่ได้ คัดลอกลิงก์จากช่องด้านบนได้เลย"
+  },
+  "share_unconfigured": {
+    "message": "เชื่อม Worker ในหน้าตั้งค่าการแชร์ก่อนครับ"
+  },
+  "share_too_large": {
+    "message": "ภาพเกินขนาดแชร์ 20 MB ลองครอปให้เล็กลงหรือบันทึกเป็น PNG"
+  },
+  "share_unavailable": {
+    "message": "สร้างลิงก์ไม่ได้ ตรวจการเชื่อมต่อแล้วลองอีกครั้ง"
+  },
+  "share_no_expiry": {
+    "message": "ไม่หมดอายุ"
+  },
+  "share_manager_title": {
+    "message": "ลิงก์ที่แชร์"
+  },
+  "share_manager_hint": {
+    "message": "กดยกเลิกแชร์เพื่อลบภาพจาก Cloudflare ลิงก์ที่ตั้งอายุไว้จะหายจากรายการเมื่อหมดอายุ"
+  },
+  "share_history_empty": {
+    "message": "บัญชี Windows นี้ยังไม่มีลิงก์ที่ใช้งานอยู่"
+  },
+  "share_legacy_link": {
+    "message": "ยกเลิกแชร์จากลิงก์เดิม"
+  },
+  "share_legacy_hint": {
+    "message": "วางลิงก์ Gogi Screenshot"
+  },
+  "share_revoke": {
+    "message": "ยกเลิกแชร์"
+  },
+  "share_history_loading": {
+    "message": "กำลังโหลดลิงก์ที่แชร์…"
+  },
+  "share_history_failed": {
+    "message": "โหลดลิงก์ที่แชร์จากบัญชี Windows นี้ไม่ได้"
+  },
+  "share_revoking": {
+    "message": "กำลังยกเลิกลิงก์และลบภาพ…"
+  },
+  "share_revoked": {
+    "message": "ยกเลิกแชร์และลบภาพแล้ว"
+  },
+  "share_revoke_failed": {
+    "message": "ยกเลิกแชร์ไม่สำเร็จ ลองอีกครั้ง"
+  },
+  "share_invalid_link": {
+    "message": "ใส่ลิงก์จากบริการแชร์ Gogi Screenshot ของคุณ"
+  },
+  "share_manager_copied": {
+    "message": "คัดลอกลิงก์แล้ว"
+  },
+  "share_manager_copy_failed": {
+    "message": "คัดลอกลงคลิปบอร์ดไม่ได้ ลองอีกครั้ง"
+  },
+  "share_closed_link": {
+    "message": "ลิงก์นี้หมดอายุหรือถูกยกเลิกแล้ว"
+  },
+  "share_copied_no_expiry": {
+    "message": "คัดลอกลิงก์แล้ว ลิงก์จะเปิดได้จนกว่าคุณจะยกเลิกแชร์"
+  },
+  "share_unconfirmed": {
+    "message": "ยังยืนยันผลอัปโหลดไม่ได้"
+  },
+  "share_expires_at": {
+    "message": "หมดอายุ $expires$",
+    "placeholders": {
+      "expires": {
+        "content": "$1"
+      }
+    }
+  },
+  "share_settings_connect": {
+    "message": "เชื่อม Cloudflare"
+  },
+  "share_settings_title": {
+    "message": "ตั้งค่าการแชร์"
+  },
+  "share_settings_hint": {
+    "message": "เชื่อม Worker ของ Gogi Screenshot ในบัญชี Cloudflare ของคุณ แล้วทดสอบการเชื่อมต่อก่อนบันทึก"
+  },
+  "share_settings_viewer": {
+    "message": "ที่อยู่ลิงก์สั้น (ไม่บังคับ)"
+  },
+  "share_settings_viewer_invalid": {
+    "message": "กรอกที่อยู่ HTTPS ของหน้าเปิดภาพ โดยไม่ต้องใส่พาธ"
+  },
+  "share_viewer_unavailable": {
+    "message": "หน้าเปิดลิงก์สั้นใช้งานไม่ได้หรือเชื่อมกับ Worker คนละตัว ตรวจที่อยู่ลิงก์สั้นแล้วลองอีกครั้ง"
+  },
+  "cloud_setup_title": {
+    "message": "ตั้งค่า Cloudflare อัตโนมัติ"
+  },
+  "cloud_setup_intro": {
+    "message": "สร้าง Worker, ที่เก็บภาพ และหน้า Pages ในบัญชี Cloudflare ที่คุณเลือก โทเค็นสำหรับตั้งค่าใช้เฉพาะระหว่างขั้นตอนนี้"
+  },
+  "cloud_setup_open_tokens": {
+    "message": "เปิดหน้าสร้าง API Token"
+  },
+  "cloud_setup_permissions_title": {
+    "message": "สิทธิ์สำหรับ API Token"
+  },
+  "cloud_setup_permissions_guide": {
+    "message": "เลือก Create Token แล้วเลือก Create Custom Token ใช้สิทธิ์ระดับ Account ตามรายการ และเลือกเฉพาะบัญชีที่ต้องการตั้งค่า"
+  },
+  "cloud_setup_token": {
+    "message": "Cloudflare API Token สำหรับตั้งค่า"
+  },
+  "cloud_setup_load_accounts": {
+    "message": "ค้นหาบัญชี"
+  },
+  "cloud_setup_account": {
+    "message": "บัญชี Cloudflare"
+  },
+  "cloud_setup_project": {
+    "message": "ชื่อหน้าเปิดภาพ"
+  },
+  "cloud_setup_project_hint": {
+    "message": "จะใช้ชื่อนี้เป็นที่อยู่ pages.dev สำหรับลิงก์แชร์ครั้งถัดไป"
+  },
+  "cloud_setup_provision": {
+    "message": "สร้างบริการและเชื่อมต่อ"
+  },
+  "cloud_setup_saved": {
+    "message": "ตั้งค่าการแชร์แล้ว ลิงก์สั้นจะใช้ $viewer$",
+    "placeholders": {"viewer":{"content":"$1"}}
+  },
+  "cloud_step_account": {
+    "message": "ตรวจบัญชี Cloudflare"
+  },
+  "cloud_step_subdomain": {
+    "message": "เตรียมที่อยู่ Worker"
+  },
+  "cloud_step_storage": {
+    "message": "ตั้งพื้นที่เก็บภาพและฐานข้อมูล"
+  },
+  "cloud_step_worker": {
+    "message": "เผยแพร่ Worker"
+  },
+  "cloud_step_pages": {
+    "message": "เตรียมและเผยแพร่หน้า Pages"
+  },
+  "cloud_step_verify": {
+    "message": "ตรวจการเชื่อมต่อก่อนบันทึก"
+  },
+  "cloud_setup_permissions": {
+    "message": "โทเค็นใช้กับบัญชีนี้ไม่ได้หรือสิทธิ์ไม่ครบ ตรวจสิทธิ์ในรายการแล้วลองอีกครั้ง"
+  },
+  "cloud_setup_no_accounts": {
+    "message": "ไม่พบบัญชีที่อนุญาตให้โทเค็นนี้เข้าถึง"
+  },
+  "cloud_setup_account_invalid": {
+    "message": "เลือกบัญชี Cloudflare ที่โทเค็นนี้เข้าถึงได้"
+  },
+  "cloud_setup_project_invalid": {
+    "message": "ใช้ชื่อ 3–24 ตัว เป็นอักษรอังกฤษตัวเล็ก ตัวเลข หรือขีดกลางระหว่างตัวอักษร"
+  },
+  "cloud_setup_token_invalid": {
+    "message": "กรอก API Token ที่สร้างจาก Cloudflare"
+  },
+  "cloud_setup_name_used": {
+    "message": "บัญชีนี้มีโครงการ Pages ชื่อนี้อยู่แล้ว เลือกชื่อใหม่"
+  },
+  "cloud_setup_api": {
+    "message": "Cloudflare ตอบกลับข้อผิดพลาดระหว่าง $step$",
+    "placeholders": {"step":{"content":"$1"}}
+  },
+  "cloud_setup_api_code": {
+    "message": "Cloudflare ตอบกลับรหัส $code$ ระหว่าง $step$",
+    "placeholders": {"step":{"content":"$1"},"code":{"content":"$2"}}
+  },
+  "cloud_setup_deploy_failed": {
+    "message": "เผยแพร่หน้า Pages ไม่สำเร็จ ลองอีกครั้งด้วยบัญชีและชื่อเดิม"
+  },
+  "cloud_setup_pending": {
+    "message": "บริการยังไม่พร้อม ลองอีกครั้งด้วยบัญชีและชื่อเดิมเพื่อทำต่อ"
+  },
+  "cloud_setup_busy": {
+    "message": "กำลังตั้งค่าบัญชีนี้ในอีกหน้าต่าง รอให้เสร็จก่อนลองอีกครั้ง"
+  },
+  "cloud_setup_disk": {
+    "message": "บันทึกข้อมูลการตั้งค่าลง Windows ไม่สำเร็จ"
+  },
+  "cloud_setup_network": {
+    "message": "ติดต่อ Cloudflare ไม่สำเร็จ ตรวจอินเทอร์เน็ตแล้วลองอีกครั้ง"
+  },
+  "cloud_setup_browser_error": {
+    "message": "เปิดหน้า API Token ไม่สำเร็จ เปิดเมนู API Tokens ในบัญชี Cloudflare ของคุณ"
+  },
+  "share_settings_url": {
+    "message": "URL ของ Worker"
+  },
+  "share_settings_token": {
+    "message": "รหัสอัปโหลด Gogi Screenshot"
+  },
+  "share_settings_guide": {
+    "message": "ดูวิธีสร้าง Worker ในไฟล์ ShareService/README.md ที่มากับแอป"
+  },
+  "share_settings_in_use": {
+    "message": "Worker ที่บันทึกไว้ $endpoint$",
+    "placeholders": {
+      "endpoint": {
+        "content": "$1"
+      }
+    }
+  },
+  "share_settings_not_connected": {
+    "message": "บัญชี Windows นี้ยังไม่ได้ตั้งค่าการแชร์"
+  },
+  "share_settings_existing_token": {
+    "message": "เว้นว่างเพื่อใช้รหัสเดิมกับ Worker ที่บันทึกไว้"
+  },
+  "share_settings_test": {
+    "message": "ทดสอบการเชื่อมต่อ"
+  },
+  "share_settings_save": {
+    "message": "บันทึกการตั้งค่า"
+  },
+  "share_settings_testing": {
+    "message": "กำลังตรวจการเชื่อมต่อกับ Worker…"
+  },
+  "share_settings_saved": {
+    "message": "บันทึกการตั้งค่าการแชร์แล้ว"
+  },
+  "share_settings_works": {
+    "message": "เชื่อมต่อสำเร็จ กดบันทึกการตั้งค่าได้เลย"
+  },
+  "share_settings_load_failed": {
+    "message": "โหลดการตั้งค่าการแชร์ไม่ได้"
+  },
+  "share_settings_invalid_url": {
+    "message": "กรอก URL แบบ HTTPS ของ Worker โดยใส่เฉพาะชื่อโดเมน"
+  },
+  "share_settings_invalid_token": {
+    "message": "กรอกรหัสอัปโหลด 43 ตัวอักษรของ Worker นี้"
+  },
+  "share_settings_worker_mismatch": {
+    "message": "ปลายทางไม่ตอบกลับเป็น Gogi Screenshot Worker รุ่นปัจจุบัน ตรวจ URL หรืออัปเดต Worker แล้วลองอีกครั้ง"
+  },
+  "share_settings_token_rejected": {
+    "message": "Worker ปฏิเสธรหัสอัปโหลด ตรวจรหัสของ Worker นี้แล้วลองอีกครั้ง"
+  },
+  "share_settings_connection_failed": {
+    "message": "ตรวจการเชื่อมต่อกับบริการแชร์ไม่ได้ ลองอีกครั้ง"
+  },
+  "share_settings_write_failed": {
+    "message": "บันทึกการตั้งค่าให้บัญชี Windows นี้ไม่ได้"
+  },
+  "windows_capture_all": {
+    "message": "แคปทุกจอ"
+  },
+  "windows_capture_all_hint": {
+    "message": "รวมทุกมอนิเตอร์เป็นภาพเดียว"
+  },
+  "windows_capturing_all": {
+    "message": "กำลังแคปและรวมภาพทุกจอ…"
+  },
+  "windows_capture_all_ready": {
+    "message": "แคปครบ $count$ จอแล้ว",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "windows_capture_all_failed": {
+    "message": "แคปได้ไม่ครบทุกจอ ตรวจว่าจอที่ต้องการเปิดอยู่แล้วลองใหม่"
+  },
+  "windows_capture_layout_changed": {
+    "message": "การจัดจอเปลี่ยนระหว่างแคป ลองอีกครั้งเมื่อจัดจอเสร็จ"
+  },
+  "windows_capture_instant": {
+    "message": "แคปจอทันที"
+  },
+  "windows_capture_instant_hint": {
+    "message": "แคปมอนิเตอร์ที่เมาส์อยู่"
+  },
+  "windows_capture_select_hint": {
+    "message": "เลือกแหล่งภาพจากหน้าต่างของ Windows"
+  },
+  "windows_capturing_instant": {
+    "message": "กำลังแคปมอนิเตอร์…"
+  },
+  "settings_title": {
+    "message": "การตั้งค่า"
+  },
+  "shortcuts_title": {
+    "message": "คีย์ลัด"
+  },
+  "shortcuts_hint": {
+    "message": "คลิกช่องแล้วกดคีย์ลัด ใช้ Ctrl หรือ Alt ร่วมกับตัวอักษร ตัวเลข หรือ F1–F11 คีย์ลัดใช้ได้ระหว่างที่เปิด Gogi Screenshot"
+  },
+  "shortcuts_clear": {
+    "message": "ล้าง"
+  },
+  "shortcuts_save": {
+    "message": "บันทึกคีย์ลัด"
+  },
+  "shortcuts_disabled": {
+    "message": "ปิดใช้"
+  },
+  "shortcuts_invalid": {
+    "message": "กด Ctrl หรือ Alt ร่วมกับตัวอักษร ตัวเลข หรือ F1–F11"
+  },
+  "shortcuts_duplicate": {
+    "message": "ตั้งคีย์ลัดของทั้งสองคำสั่งให้ต่างกัน"
+  },
+  "shortcuts_conflict": {
+    "message": "Windows หรือแอปอื่นใช้คีย์ลัดนี้อยู่ ลองเลือกชุดปุ่มอื่น"
+  },
+  "shortcuts_saved": {
+    "message": "บันทึกคีย์ลัดแล้ว ปิดหน้าตั้งค่าเพื่อเริ่มใช้"
+  },
+  "shortcuts_in_use": {
+    "message": "กำลังแก้คีย์ลัดอยู่ในหน้าต่าง Gogi Screenshot อีกบาน"
+  },
+  "shortcuts_error": {
+    "message": "โหลดหรือบันทึกคีย์ลัดไม่ได้"
+  },
+  "language_label": {
+    "message": "ภาษาของแอป"
+  },
+  "language_windows": {
+    "message": "ตามภาษา Windows"
+  },
+  "language_save_failed": {
+    "message": "บันทึกภาษาที่เลือกไม่ได้"
+  }
+}
