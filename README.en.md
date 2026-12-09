@@ -8,9 +8,9 @@ Capture one monitor, all monitors, or a specific window on Windows. Crop the ima
 
 Use **Brush** to draw opaque strokes, or drag **Blur** or **Mosaic** over the area you want to change. All three tools support adjustable stroke width and **Undo**.
 
-## Editor preview · v1.9.0
+## Editor preview · v1.10.0
 
-![Gogi Screenshot v1.9.0 editor with English menus, a text annotation, and a yellow highlight](docs/images/editor-v1.9.0-en.png)
+![Gogi Screenshot v1.10.0 editor with English menus and examples of the opaque brush, blur, and mosaic](docs/images/editor-v1.10.0-en.png)
 
 ## Get started
 
